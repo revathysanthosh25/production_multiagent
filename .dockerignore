@@ -1,0 +1,9 @@
+.venv
+.git
+.env
+*.ipynb
+__pycache__
+*.pyc
+.DS_Store
+README.md
+checkpoints.db*
